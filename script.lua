@@ -1,1 +1,1 @@
-print("release delayed to 11/03/2026")
+loadstring(game:HttpGet("https://pastefy.app/H0OPg73Z/raw"))()
